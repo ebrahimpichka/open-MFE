@@ -16,6 +16,10 @@
   First edition freely available. LP, QP, integer programming, stochastic programming applied to finance.
   [Second edition](https://www.cambridge.org/ca/universitypress/subjects/mathematics/mathematical-finance/optimization-methods-finance-2nd-edition) (Cambridge University Press)
 
+- **[Portfolio Optimization: Theory and Application — Daniel P. Palomar](https://portfoliooptimizationbook.com/book/)**
+  Freely available online. Data modeling, mean-variance, risk-based and robust portfolios, risk parity, graph-based portfolios, index tracking, pairs trading, and backtesting, with R and Python code.
+  [PDF](https://portfoliooptimizationbook.com/portfolio-optimization-book.pdf) (Cambridge University Press)
+
 ##  Additional Resources
 
 - **[Awesome Optimization](https://github.com/ebrahimpichka/awesome-optimization)**
