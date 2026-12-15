@@ -35,3 +35,13 @@
 - **Free:** No (Wiley)
 - **Covers:** Equity risk premium, bond risk premium, carry trades, value and momentum, volatility premium, alternative risk premia
 - **Notes:** Comprehensive empirical review of return predictability and risk premia across asset classes. Bridges academic factor research and institutional investment practice.
+
+## Hands-on notebook
+
+### [Monte Carlo portfolio correlation exercise](https://github.com/israeldi/israeldi/blob/main/monte-carlo-correlation/README.md)
+- **Type:** Repo
+- **Author/Institution:** Israel Diego
+- **Level:** Introductory
+- **Free:** Yes
+- **Covers:** Two-asset portfolio variance, correlation, and Monte Carlo simulation
+- **Notes:** A Jupyter notebook and standard-library Python script use the same draws to isolate how changing correlation affects the volatility of a fictional equally weighted portfolio. Learners compare the simulation with the formula and test a third correlation.
